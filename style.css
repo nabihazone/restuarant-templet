@@ -1,0 +1,291 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#hero{
+  
+
+height: 100vh;
+
+background-image:linear-gradient(0deg, rgba(9.197244644165039, 8.92899227142334, 8.92899227142334, 1),rgba(16, 16, 16, 0) 100%), url(assets/hero-bg.png);
+
+background-position: center;
+background-size: cover;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+#hero .hero-content{
+width: 515px;
+/* border: 1px solid red; */
+color: white;
+text-align: center;
+line-height: 60px;
+ 
+
+
+
+
+
+
+}
+#hero .hero-content .subtitle{
+
+opacity: 0.8;
+color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-size: 18px;
+font-weight: 500;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+#hero .hero-content .title{
+color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-size: 35px;
+font-weight: 300;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;
+}
+#hero .hero-content .des{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-size: 10px;
+font-weight: 300;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: center;
+opacity: 0.6;
+margin-top: 10px;
+}
+#hero .hero-content .btn{
+    color: rgba(255, 255, 255, 1);
+
+
+background: rgba(82, 195, 3, 1);
+
+font-family: work sans-serif;
+font-size: 12px;
+
+
+letter-spacing: 0%;
+text-align: center;
+padding:10px;
+border-radius: 8px;
+}
+/* project2 */
+.favfood{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 30px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+.Sale{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 30px;
+ font-weight: bold;
+}
+.top-title{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.6;
+  font-size: 15px;
+}
+#hero1{
+     display: flex;
+    justify-content: center; 
+    align-items: center; 
+    
+   
+   min-height: 100vh;
+   
+}
+.card{
+ 
+width: 300px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+.card img{
+    width: 100%;
+}
+.description{
+    color: rgba(16, 16, 16, 1);
+opacity: 0.6;
+font-family: Work Sans;
+font-size: 15px;
+font-weight: 300;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: center;
+margin-top: 15px;
+margin-bottom: 25px;
+}
+.btn{
+    background-color:limegreen;
+ border-radius: 8px;
+   padding: 10px 20px;
+ color: aliceblue;
+ border: none;
+ margin-top: 20px;
+
+}
+.pizza{
+    background: rgba(82, 195, 3, 0.15);
+    font-size: small;
+ padding: 10px 20px 5px 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;  
+  gap: 20px;               
+  margin-top: 30px;
+}
+
+.cardbox{
+  width: 250px;
+  padding: 15px;
+ 
+  text-align: center;
+  background: #fff;
+}
+.btn-container {
+  margin-top: 35px;        
+  text-align: center;      
+}
+
+.button {
+  padding: 10px 20px;
+  background: limegreen;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top:none;
+}
+h1{
+  margin-top: 10px;
+}
+/* project3 */
+#about{
+  margin-top: 60px;
+}
+.us {
+  display: flex;
+  align-items: center; 
+  gap: 10px;
+}
+
+.us img {
+  width: 100%;
+  
+}
+
+.text {
+  display: flex;
+  flex-direction: column;  
+  justify-content: center;
+  align-items: center;
+}
+
+.text h4 {
+  margin-bottom: 2px;
+  font-size: 30px;
+  margin-left: 30px;
+}
+
+.text .text-2 {
+  margin: 5px;
+  font-size: 30px;
+  color: black;
+margin-left: 80px;
+
+
+}
+.follow{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 20px;
+color: black;
+
+padding: 16px;
+
+
+}
+.image-platter{
+width: 50%;
+}
+.food{
+  width: 50%;
+}
+.facebook{
+  width:40px;
+margin-top: 20px;
+
+}
+.twitter{
+  width:30px;
+margin-top: 25px;
+}
+.insta{
+  width:40px;
+margin-top: 20px;
+
+}
+.printrest{
+  width:40px;
+margin-top: 20px;
+
+}
+.logo{
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 20px;
+
+}
+.hr{
+  margin-top: 10px;
+ 
+}
+.last-sms{
+background-image:url(assets/social-bg.png) ;
+background-position: center;
+background-size: cover;
+height: 100vh;
+  margin-top: 80px;
+  margin-bottom: 80px;
+text-align: center;
+
+}
+.line{
+  width:900px;
+     margin: auto;
+}
+.conclusion{
+    margin-top: 200px;
+  
+}
